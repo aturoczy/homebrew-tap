@@ -2,18 +2,18 @@
 class Eterminal < Formula
   desc "Sci-fi terminal emulator, system monitor and DevOps HUD"
   homepage "https://liveora.app/eterminal"
-  version "0.2.9"
+  version "0.2.10"
 
   depends_on :linux
 
   on_linux do
     on_intel do
       url "https://downloads.liveora.app/eterminal/#{version}/eterminal-#{version}-linux-x64.tar.gz"
-      sha256 "293812bed0d24f064ddd6742849fd7337cd99b0f435e7de15345471300cc1fb7"
+      sha256 "ac7e01d6fe87084ae21b4d047f70ee5b20ef7e9ac1e5cff450b3fcde57543e59"
     end
     on_arm do
       url "https://downloads.liveora.app/eterminal/#{version}/eterminal-#{version}-linux-arm64.tar.gz"
-      sha256 "ec3284895beb00ee8328b1d1b71d20b62bf9056b2bbee3fbe78a22d9acc93131"
+      sha256 "1a31e32e885f5aaed91779eca0a7d7426a78271d50d199b72a42e9b062754511"
     end
   end
 
