@@ -1,9 +1,9 @@
 cask "eterminal" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.10"
-  sha256 arm:   "3e6ec0e796943fd50fee9dc14e4ba72bdaa21fac8f340c730e80c221e743110a",
-         intel: "2e3fb71faf8cd6911f74946f98f7d91b9a65c17ee40663a218516734abeb6ed8"
+  version "0.2.11"
+  sha256 arm:   "65e039e70e5b2bab205b089ea50d15505e303f4e256e7f072d8eba4bef56c926",
+         intel: "5d305862ec32d0889c0aa91c26f068716414c9a095555675fea3197a31c348b1"
 
   url "https://downloads.liveora.app/eterminal/#{version}/eterminal-#{version}-osx-#{arch}.tar.gz"
   name "eterminal"
